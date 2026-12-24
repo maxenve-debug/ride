@@ -11,7 +11,8 @@ function addCountry(country) {
     .then(geo => L.geoJSON(geo, {
       pane: "borders",
       style: { color: "#7d8b78", weight: 1, fillColor: "#f4f1e6", fillOpacity: 1 },
-      onEachFeature: (f, l) => l.bindTooltip(f.properties.shapeName || f.properties.name || "", { sticky: true })
+      onEachFeature: (f, l) => l.bindTooltip(f.properties.shapeName || f.properties.name || "",
+  { permanent: true, direction: "center", className: "state-label" })
     }).addTo(map))
     .catch(() => alert("Could not load " + country.borders + ". Check the file is there and that you're using the local server."));
 
