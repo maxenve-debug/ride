@@ -1,0 +1,47 @@
+@import url("https://fonts.googleapis.com/css2?family=IM+Fell+English+SC&display=swap");
+
+/* Sea */
+#map{
+  background:radial-gradient(ellipse at center,#cfdccb 0%,#b3c9bc 60%,#9bb5aa 100%);
+}
+
+/* Land */
+.leaflet-borders-pane path{
+  fill:#eadfb5;
+  fill-opacity:1;
+  stroke:#9c8657;
+  stroke-width:.8px;
+  stroke-dasharray:4 3;
+}
+.leaflet-borders-pane path:nth-of-type(4n+1){fill:#d9d6a6}
+.leaflet-borders-pane path:nth-of-type(4n+2){fill:#efe3bd}
+.leaflet-borders-pane path:nth-of-type(4n+3){fill:#c9cc9c}
+
+/* Inked coastline with pale shallows around it */
+.leaflet-borders-pane svg{
+  filter:
+    drop-shadow(1px 0 0 #7a6a45) drop-shadow(-1px 0 0 #7a6a45)
+    drop-shadow(0 1px 0 #7a6a45) drop-shadow(0 -1px 0 #7a6a45)
+    drop-shadow(0 0 4px #f3ead0) drop-shadow(0 0 10px #dfe6d2);
+}
+
+/* Lettering */
+.state-label{
+  font-family:"IM Fell English SC",Georgia,serif;
+  font-size:11px;
+  letter-spacing:.18em;
+  color:#5a4a2c;
+  text-shadow:0 0 3px #f3ead0,0 0 3px #f3ead0;
+}
+
+/* Paper grain and aged edges */
+#map::after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:660;
+  pointer-events:none;
+  mix-blend-mode:multiply;
+  box-shadow:inset 0 0 80px rgba(120,85,35,.35);
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .35 0 0 0 0 .2 0 0 0 .25 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
