@@ -5,10 +5,10 @@ const layer = L.layerGroup().addTo(map);
 const menu = document.getElementById("menu");
 const list = document.getElementById("stops");
 const LABEL_POS = {
-  "Kedah": [3.35, 101.40],
-  "Selangor": [3.80, 102.50]
-  "Johor": [4.80, 104.50]
-  "Sabah": [6.80, 104.50]
+  "Kedah": [6.00, 100.70],
+  "Selangor": [3.35, 101.40],
+  "Johor": [2.00, 103.40],
+  "Sabah": [5.40, 117.00]
 };
 
 function addCountry(country) {
