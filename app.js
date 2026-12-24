@@ -39,7 +39,7 @@ function show(line, button) {
 
   // Use line.path (detailed track points) if you have it, else join the stations
   const path = line.path || line.stations.map(s => [s[1], s[2]]);
-  const route = L.polyline(path, { color: line.color, weight: 6 }).addTo(layer);
+  const route = L.polyline(path, { color: line.color, weight: 4 }).addTo(layer);
 
   line.stations.forEach(([name, lat, lng]) => {
     const dot = L.circleMarker([lat, lng], { radius: 5, color: line.color, fillColor: "#fff", fillOpacity: 1 })
