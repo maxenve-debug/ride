@@ -4,6 +4,12 @@ map.createPane("borders").style.zIndex = 350;   // always under the train lines
 const layer = L.layerGroup().addTo(map);
 const menu = document.getElementById("menu");
 const list = document.getElementById("stops");
+const LABEL_POS = {
+  "Kedah": [3.35, 101.40],
+  "Selangor": [3.80, 102.50]
+  "Johor": [4.80, 104.50]
+  "Sabah": [6.80, 104.50]
+};
 
 function addCountry(country) {
   fetch(country.borders)
@@ -11,8 +17,12 @@ function addCountry(country) {
     .then(geo => L.geoJSON(geo, {
       pane: "borders",
       style: { color: "#7d8b78", weight: 1, fillColor: "#f4f1e6", fillOpacity: 1 },
-      onEachFeature: (f, l) => l.bindTooltip(f.properties.shapeName || f.properties.name || "",
-  { permanent: true, direction: "center", className: "state-label" })
+      onEachFeature: (f, l) => {
+        const name = f.properties.shapeName || f.properties.name || "";
+        const opts = { permanent: true, direction: "center", className: "state-label" };
+        if (LABEL_POS[name]) L.tooltip(opts).setLatLng(LABEL_POS[name]).setContent(name).addTo(map);
+        else l.bindTooltip(name, opts);
+        }
     }).addTo(map))
     .catch(() => alert("Could not load " + country.borders + ". Check the file is there and that you're using the local server."));
 
