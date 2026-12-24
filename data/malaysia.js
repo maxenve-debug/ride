@@ -4,7 +4,7 @@ addCountry({
   borders: "data/malaysia-states.geojson",
   lines: [
     { name: "KTM ETS", color: "#c8102e", stations: [
-      ["Padang Besar",6.663,100.322],["Arau",6.430,100.270],["Alor Setar",6.115,100.368],
+      ["Padang Besar",6.663,100.322],["Arau",6.430,100.270],["Anak Bukit",6.183276, 100.374734],["Alor Setar",6.115,100.368],["Gurun",5.8245065,100.4775617],
       ["Sungai Petani",5.644,100.489],["Butterworth",5.394,100.366],["Bukit Mertajam",5.362,100.459],
       ["Parit Buntar",5.127,100.493],["Taiping",4.853,100.750],["Kuala Kangsar",4.769,100.933],
       ["Ipoh",4.597,101.074],["Batu Gajah",4.469,101.036],["Kampar",4.309,101.154],
