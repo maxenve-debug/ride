@@ -91,7 +91,7 @@ addCountry({
     "my-mentara-baru": { name: "Mentara Baru", pos: [4.78934, 102.01179] },
     "my-merapoh": { name: "Merapoh", pos: [4.702, 101.995] },
     "my-telok-gunong": { name: "Telok Gunong", pos: [4.63526, 101.99271] },
-    "my-kubang-rasa": { name: "Kubang Rasa", pos: [4.1923332, 100.6444] },
+    "my-kubang-rasa": { name: "Kubang Rasa", pos: [4.596409, 101.985] },
     "my-sungai-temau": { name: "Sungai Temau", pos: [4.49778, 101.9474] },
     "my-chegar-perah": { name: "Chegar Perah", pos: [4.49059, 101.94379] },
     "my-aur-gading": { name: "Aur Gading", pos: [4.44072, 101.95489] },
