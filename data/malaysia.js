@@ -146,6 +146,6 @@ addCountry({
         "my-kuala-krau", "my-mentakab", "my-mengkarak", "my-triang", "my-kemayan", "my-bahau", "my-gemas", "my-segamat",
         "my-genuang", "my-labis", "my-bekok", "my-paloh", "my-kluang", "my-mengkibol", "my-rengam", "my-layang-layang",
         "my-kulai", "my-kempas-baru", "my-jb-sentral"
-      ],
+      ]
   ]}
 });
