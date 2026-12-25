@@ -131,7 +131,7 @@ addCountry({
         "my-layang-layang", "my-kulai", "my-kempas-baru", "my-jb-sentral"
       ],
       ["my-bukit-mertajam", "my-butterworth"]
-    ]}
+    ]},
     { id: "my-intercity", name: "KTM Intercity", color: "#c8102e", segments: [
       [
         "my-tumpat", "my-kampung-kok-pasir", "my-wakaf-bharu", "my-bunut-susu", "my-pasir-mas", "my-chica-tinggi", 
