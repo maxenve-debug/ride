@@ -148,4 +148,5 @@ addCountry({
         "my-kulai", "my-kempas-baru", "my-jb-sentral"
       ]
   ]}
+]
 });
