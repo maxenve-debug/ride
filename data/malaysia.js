@@ -125,6 +125,12 @@ addCountry({
     "my-triang": { name: "Triang", pos: [3.248, 102.414] },
     "my-kemayan": { name: "Kemayan", pos: [3.134, 102.375] },
     "my-bahau": { name: "Bahau", pos: [2.808, 102.405] },
+    "my-kota-bharu": { name: "Kota Bharu", pos: [6.0514289, 102.232453] },
+    "my-pasir-puteh": { name: "Pasir Puteh", pos: [5.8068928, 102.36556] },
+    "my-jerteh": { name: "Jerteh", pos: [5.7012774, 102.4806] },
+    "my-bandar-permaisuri": { name: "Bandar Permaisuri", pos: [5.5214934, 102.736446] },
+    "my-kuala-terengganu": { name: "Kuala Terengganu", pos: [5.17322, 103.095053] },
+    "my-dungun": { name: "Dungun", pos: [4.9539875, 103.07753] },
   },
 
   // "segments" lists the station IDs in order. A branch gets its own segment.
@@ -145,11 +151,17 @@ addCountry({
       ],
       ["my-bukit-mertajam", "my-butterworth"]
     ]},
+          
     { id: "my-ert", group: "KTM Intercity", name: "Ekspres Rakyat Timuran", color: "#1f5f99",
       segments: [EAST_COAST, SOUTH] },
+          
     { id: "my-shuttle-timuran", group: "KTM Intercity", name: "Shuttle Timuran", color: "#2e7d32",
       segments: [EAST_COAST] },  // no "stops" means every station
+          
     { id: "shuttle-tebrau", group: "KTM Intercity", name: "Shuttle Tebrau", color: "#00897b",
-      segments: [["my-jb-sentral", "sg-woodlands"]] }
+      segments: [["my-jb-sentral", "sg-woodlands"]] },
+
+    { id: "my-ecrl", name: "ECRL", color: "#00897b",
+      segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun"]] }
   ]
 });
