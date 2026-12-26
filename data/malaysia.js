@@ -1,3 +1,17 @@
+// Shared track, listed once, in order
+const EAST_COAST = ["my-tumpat", "my-kampung-kok-pasir", "my-wakaf-bharu", "my-bunut-susu", "my-pasir-mas", "my-chica-tinggi", 
+        "my-to-uban", "my-sungai-keladi", "my-bukit-panau", "my-tanah-merah", "my-temangan", "my-sungai-nal",
+        "my-kuala-krai", "my-pahi", "my-manek-urai", "my-kampung-baru-sungai-mengkuang", "my-ulu-temiang",
+        "my-kampung-baru-bukit-abu", "my-bukit-abu", "my-kuala-gris", "my-dabong", "my-kemubu", "my-sri-jaya",
+        "my-sri-mahligai", "my-sungai-tasin", "my-sri-bintang", "my-jerek-baru", "my-bertam", "my-bertam-baru",
+        "my-limau-kasturi", "my-sungai-sirian", "my-kampung-sungai-sirian", "my-sungai-koyan", "my-pan-malayan",
+        "my-gua-musang", "my-lapan-tupai", "my-mentara-baru", "my-merapoh", "my-telok-gunong", "my-kubang-rasa",
+        "my-sungai-temau", "my-chegar-perah", "my-aur-gading", "my-dura", "my-kampung-berkam", "my-bukit-betong",
+        "my-telang", "my-padang-tungku", "my-kuala-lipis", "my-kerambit", "my-mela", "my-jerantut", "my-jenderak",
+        "my-kuala-krau", "my-mentakab", "my-mengkarak", "my-triang", "my-kemayan", "my-bahau", "my-gemas"];
+const SOUTH = ["my-gemas", "my-segamat", "my-genuang", "my-labis", "my-bekok", "my-paloh", "my-kluang", "my-mengkibol", "my-rengam", "my-layang-layang",
+        "my-kulai", "my-kempas-baru", "my-jb-sentral"];
+
 // One file per country.
 addCountry({
   name: "Malaysia",
@@ -132,21 +146,12 @@ addCountry({
       ],
       ["my-bukit-mertajam", "my-butterworth"]
     ]},
-    { id: "my-intercity", name: "KTM Intercity", color: "#c8102e", segments: [
-      [
-        "my-tumpat", "my-kampung-kok-pasir", "my-wakaf-bharu", "my-bunut-susu", "my-pasir-mas", "my-chica-tinggi", 
-        "my-to-uban", "my-sungai-keladi", "my-bukit-panau", "my-tanah-merah", "my-temangan", "my-sungai-nal",
-        "my-kuala-krai", "my-pahi", "my-manek-urai", "my-kampung-baru-sungai-mengkuang", "my-ulu-temiang",
-        "my-kampung-baru-bukit-abu", "my-bukit-abu", "my-kuala-gris", "my-dabong", "my-kemubu", "my-sri-jaya",
-        "my-sri-mahligai", "my-sungai-tasin", "my-sri-bintang", "my-jerek-baru", "my-bertam", "my-bertam-baru",
-        "my-limau-kasturi", "my-sungai-sirian", "my-kampung-sungai-sirian", "my-sungai-koyan", "my-pan-malayan",
-        "my-gua-musang", "my-lapan-tupai", "my-mentara-baru", "my-merapoh", "my-telok-gunong", "my-kubang-rasa",
-        "my-sungai-temau", "my-chegar-perah", "my-aur-gading", "my-dura", "my-kampung-berkam", "my-bukit-betong",
-        "my-telang", "my-padang-tungku", "my-kuala-lipis", "my-kerambit", "my-mela", "my-jerantut", "my-jenderak",
-        "my-kuala-krau", "my-mentakab", "my-mengkarak", "my-triang", "my-kemayan", "my-bahau", "my-gemas", "my-segamat",
-        "my-genuang", "my-labis", "my-bekok", "my-paloh", "my-kluang", "my-mengkibol", "my-rengam", "my-layang-layang",
-        "my-kulai", "my-kempas-baru", "my-jb-sentral"
-      ]
-  ]}
-]
+    { id: "my-ert", group: "KTM Intercity", name: "Ekspres Rakyat Timuran", color: "#1f5f99",
+      segments: [EAST_COAST, SOUTH],
+      stops: ["my-tumpat", "my-kuala-lipis", "my-gemas", "my-kluang", "my-jb-sentral"] },  // incomplete
+    { id: "my-shuttle-timuran", group: "KTM Intercity", name: "Shuttle Timuran", color: "#2e7d32",
+      segments: [EAST_COAST] },  // no "stops" means every station
+    { id: "shuttle-tebrau", group: "KTM Intercity", name: "Shuttle Tebrau", color: "#00897b",
+      segments: [["my-jb-sentral", "sg-woodlands"]] }
+  ]
 });
