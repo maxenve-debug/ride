@@ -8,7 +8,7 @@ const EAST_COAST = ["my-tumpat", "my-kampung-kok-pasir", "my-wakaf-bharu", "my-b
         "my-gua-musang", "my-lapan-tupai", "my-mentara-baru", "my-merapoh", "my-telok-gunong", "my-kubang-rasa",
         "my-sungai-temau", "my-chegar-perah", "my-aur-gading", "my-dura", "my-kampung-berkam", "my-bukit-betong",
         "my-telang", "my-padang-tungku", "my-kuala-lipis", "my-kerambit", "my-mela", "my-jerantut", "my-jenderak",
-        "my-kuala-krau", "my-kerdau", "my-mentakab", "my-mengkarak", "my-triang", "my-kemayan", "my-bahau", "my-gemas"];
+        "my-kuala-krau", "my-mentakab", "my-mengkarak", "my-triang", "my-kemayan", "my-bahau", "my-gemas"];
 const SOUTH = ["my-gemas", "my-segamat", "my-genuang", "my-labis", "my-bekok", "my-paloh", "my-kluang", "my-mengkibol", "my-rengam", "my-layang-layang",
         "my-kulai", "my-kempas-baru", "my-jb-sentral"];
 
@@ -120,7 +120,6 @@ addCountry({
     "my-jerantut": { name: "Jerantut", pos: [3.937, 102.363] },
     "my-jenderak": { name: "Jenderak", pos: [3.807343, 102.359165] },
     "my-kuala-krau": { name: "Kuala Krau", pos: [3.705, 102.363] },
-    "my-kerdau": { name: "Kerdau", pos: [3.577513, 102.369700] },
     "my-mentakab": { name: "Mentakab", pos: [3.485, 102.349] },
     "my-mengkarak": { name: "Mengkarak", pos: [3.320, 102.410] },
     "my-triang": { name: "Triang", pos: [3.248, 102.414] },
