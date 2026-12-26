@@ -148,7 +148,6 @@ addCountry({
     ]},
     { id: "my-ert", group: "KTM Intercity", name: "Ekspres Rakyat Timuran", color: "#1f5f99",
       segments: [EAST_COAST, SOUTH],
-      stops: ["my-tumpat", "my-kuala-lipis", "my-gemas", "my-kluang", "my-jb-sentral"] },  // incomplete
     { id: "my-shuttle-timuran", group: "KTM Intercity", name: "Shuttle Timuran", color: "#2e7d32",
       segments: [EAST_COAST] },  // no "stops" means every station
     { id: "shuttle-tebrau", group: "KTM Intercity", name: "Shuttle Tebrau", color: "#00897b",
