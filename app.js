@@ -31,7 +31,13 @@ function addCountry(country) {
   const h = document.createElement("h2");
   h.textContent = country.name;
   menu.appendChild(h);
+  let lastGroup;
   country.services.forEach(service => {
+    if (service.group && service.group !== lastGroup) {
+  const g = document.createElement("h3");
+  g.textContent = lastGroup = service.group;
+  menu.appendChild(g);
+}
     const b = document.createElement("button");
     b.textContent = service.name;
     b.style.setProperty("--c", service.color);
@@ -53,7 +59,7 @@ function show(service, button) {
   const route = L.polyline(path, { color: service.color, weight: 4 }).addTo(layer);
 
   // A Set stops junction stations from being listed twice
-  new Set(service.segments.flat()).forEach(id => {
+  new Set(service.stops || service.segments.flat()).forEach(id => {
     const { name, pos } = STATIONS[id];
     const dot = L.circleMarker(pos, { radius: 5, color: service.color, fillColor: "#fff", fillOpacity: 1 })
       .bindTooltip(name).addTo(layer);
