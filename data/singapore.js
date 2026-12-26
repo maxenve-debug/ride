@@ -6,4 +6,3 @@ addCountry({
   },
     services: []
 });
-});
