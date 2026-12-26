@@ -138,7 +138,7 @@ addCountry({
         "my-to-uban", "my-sungai-keladi", "my-bukit-panau", "my-tanah-merah", "my-temangan", "my-sungai-nal",
         "my-kuala-krai", "my-pahi", "my-manek-urai", "my-kampung-baru-sungai-mengkuang", "my-ulu-temiang",
         "my-kampung-baru-bukit-abu", "my-bukit-abu", "my-kuala-gris", "my-dabong", "my-kemubu", "my-sri-jaya",
-        "my-sri-mahligai", "my-sri-bintang", "my-sungai-tasin", "my-jerek-baru", "my-bertam", "my-bertam-baru",
+        "my-sri-mahligai", "my-sungai-tasin", "my-sri-bintang", "my-jerek-baru", "my-bertam", "my-bertam-baru",
         "my-limau-kasturi", "my-sungai-sirian", "my-kampung-sungai-sirian", "my-sungai-koyan", "my-pan-malayan",
         "my-gua-musang", "my-lapan-tupai", "my-mentara-baru", "my-merapoh", "my-telok-gunong", "my-kubang-rasa",
         "my-sungai-temau", "my-chegar-perah", "my-aur-gading", "my-dura", "my-kampung-berkam", "my-bukit-betong",
