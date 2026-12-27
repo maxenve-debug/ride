@@ -141,6 +141,25 @@ addCountry({
     "my-temerloh": { name: "Temerloh", pos: [3.4434429, 102.31685] },
     "my-bentong": { name: "Bentong", pos: [3.4784609, 101.90859] },
     "my-itt-gombak": { name: "ITT Gombak", pos: [3.2329291, 101.72085] },
+    "my-kuala-kubu-bharu": { name: "Kuala Kubu Bharu", pos: [3.5532254, 101.637009] },
+    "my-rasa": { name: "Rasa", pos: [3.5000573, 101.63142] },
+    "my-serendah": { name: "Serendah", pos: [3.3759693, 101.61196] },
+    "my-kuang": { name: "Kuang", pos: [3.258249, 101.550219] },
+    "my-kepong": { name: "Kepong", pos: [3.2027309, 101.62831] },
+    "my-segambut-utara": { name: "Segambut Utara", pos: [3.19197, 101.650453] },
+    "my-segambut": { name: "Segambut", pos: [3.1919967, 101.642702] },
+    "my-putra": { name: "Putra", pos: [3.1652849, 101.6865] },
+    "my-bank-negara": { name: "Bank Negara", pos: [3.1547994, 101.69056] },
+    "my-abdullah-hukum": { name: "Abdullah Hukum", pos: [3.1188634, 101.67079] },
+    "my-angkasapuri": { name: "Angkasapuri", pos: [3.1131093, 101.673367] },
+    "my-pantai-dalam": { name: "Pantai Dalam", pos: [3.095607, 101.669927] },
+    "my-petaling": { name: "Petaling", pos: [3.086485,101.664338] },
+    "my-jalan-templer": { name: "Jalan Templer", pos: [3.084013,101.656402] },
+    "my-kg-dato-harun": { name: "Kg Dato Harun", pos: [3.084828,101.632339] },
+    "my-seri-setia": { name: "Seri Setia", pos: [3.0844426,101.61929] },
+    "my-setia-jaya": { name: "Setia Jaya", pos: [3.083373,101.61143] },
+    "my-subang-jaya": { name: "Subang Jaya", pos: [3.084554,101.587373] },
+    "my-batu-tiga": { name: "Batu Tiga", pos: [3.076091,101.559811] },
   },
 
   // "segments" lists the station IDs in order. A branch gets its own segment.
@@ -174,6 +193,12 @@ addCountry({
     { id: "my-ecrl", name: "ECRL", color: "#00897b",
       segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun",
                   "my-kemasik", "my-chukai", "my-cherating", "my-kuantan-port-city", "my-kota-sas", "my-paya-besar",
-                  "my-maran", "my-temerloh", "my-bentong", "my-itt-gombak"]] }
+                  "my-maran", "my-temerloh", "my-bentong", "my-itt-gombak"]] },
+    { id: "ktm-komuter-central", name: "KTM Komuter Central Sector", color: "#00897b",
+      segments: [["my-tanjung-malim", "my-kuala-kubu-bharu", "my-rasa", "my-batang-kali", "my-serendah", "my-rawang",
+                  "my-kuang", "my-sungai-buloh", "my-kepong-sentral", "my-kepong", "my-segambut-utara", "my-segambut",
+                  "my-putra", "my-bank-negara", "my-kuala-lumpur", "my-kl-sentral", "my-abdullah-hukum", "my-angkasapuri",
+                  "my-pantai-dalam", "my-petaling", "my-jalan-templer", "my-kg-dato-harun", "my-seri-setia",
+                  "my-setia-jaya", "my-subang-jaya", "my-batu-tiga"]] }
   ]
 });
