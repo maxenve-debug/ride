@@ -131,6 +131,16 @@ addCountry({
     "my-bandar-permaisuri": { name: "Bandar Permaisuri", pos: [5.5214934, 102.736446] },
     "my-kuala-terengganu": { name: "Kuala Terengganu", pos: [5.17322, 103.095053] },
     "my-dungun": { name: "Dungun", pos: [4.9539875, 103.07753] },
+    "my-kemasik": { name: "Kemasik", pos: [4.5029106, 103.41961] },
+    "my-chukai": { name: "Chukai", pos: [4.2487163, 103.38005] },
+    "my-cherating": { name: "Cherating", pos: [4.1523051, 103.37248] },
+    "my-kuantan-port-city": { name: "Kuantan Port City", pos: [3.9628499, 103.34075] },
+    "my-kota-sas": { name: "KotaSAS", pos: [3.8652899, 103.29135] },
+    "my-paya-besar": { name: "Paya Besar", pos: [3.7470339, 103.119428] },
+    "my-maran": { name: "Maran", pos: [3.5409855, 102.661072] },
+    "my-temerloh": { name: "Temerloh", pos: [3.4434429, 102.31685] },
+    "my-bentong": { name: "Bentong", pos: [3.4784609, 101.90859] },
+    "my-itt-gombak": { name: "ITT Gombak", pos: [3.2329291, 101.72085] },
   },
 
   // "segments" lists the station IDs in order. A branch gets its own segment.
@@ -162,6 +172,8 @@ addCountry({
       segments: [["my-jb-sentral", "sg-woodlands"]] },
 
     { id: "my-ecrl", name: "ECRL", color: "#00897b",
-      segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun"]] }
+      segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun",
+                  "my-kemasik", "my-chukai", "my-cherating", "my-kuantan-port-city", "my-kota-sas", "my-paya-besar",
+                  "my-maran", "my-temerloh", "my-bentong", "my-itt-gombak"]] }
   ]
 });
