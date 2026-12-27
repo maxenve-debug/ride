@@ -31,19 +31,32 @@ function addCountry(country) {
   const h = document.createElement("h2");
   h.textContent = country.name;
   menu.appendChild(h);
-  let lastGroup;
+    const groups = {};
   country.services.forEach(service => {
-    if (service.group && service.group !== lastGroup) {
-  const g = document.createElement("h3");
-  g.textContent = lastGroup = service.group;
-  menu.appendChild(g);
-}
+    let parent = menu;
+    if (service.group) {
+      if (!groups[service.group]) {
+        const head = document.createElement("button");
+        const box = document.createElement("div");
+        head.textContent = service.group + " ▸";
+        head.style.setProperty("--c", service.color);  // colour of its first service
+        box.className = "sub";
+        box.hidden = true;
+        head.onclick = () => {
+          box.hidden = !box.hidden;
+          head.textContent = service.group + (box.hidden ? " ▸" : " ▾");
+        };
+        menu.append(head, box);
+        groups[service.group] = box;
+      }
+      parent = groups[service.group];
+    }
     const b = document.createElement("button");
     b.textContent = service.name;
     b.style.setProperty("--c", service.color);
     b.setAttribute("aria-pressed", "false");
     b.onclick = () => show(service, b);
-    menu.appendChild(b);
+    parent.appendChild(b);
   });
 }
 
