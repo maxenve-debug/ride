@@ -160,6 +160,15 @@ addCountry({
     "my-setia-jaya": { name: "Setia Jaya", pos: [3.083373,101.61143] },
     "my-subang-jaya": { name: "Subang Jaya", pos: [3.084554,101.587373] },
     "my-batu-tiga": { name: "Batu Tiga", pos: [3.076091,101.559811] },
+    "my-shah-alam": { name: "Shah Alam", pos: [3.056388,101.525302] },
+    "my-padang-jawa": { name: "Padang Jawa", pos: [3.052532,101.492742] },
+    "my-bukit-badak": { name: "Bukit Badak", pos: [3.036147,101.470176] },
+    "my-klang": { name: "Klang", pos: [3.043078,101.449543] },
+    "my-teluk-pulai": { name: "Teluk Pulai", pos: [3.04089,101.432153] },
+    "my-teluk-gadong": { name: "Teluk Gadong", pos: [3.033932,101.424947] },
+    "my-kg-raja-uda": { name: "Kg Raja Uda", pos: [3.020253,101.41023] },
+    "my-jalan-kastam": { name: "Jalan Kastam", pos: [3.013128,101.402599] },
+    "my-pelabuhan-klang": { name: "Pelabuhan Klang", pos: [2.999323,101.39179] },
   },
 
   // "segments" lists the station IDs in order. A branch gets its own segment.
@@ -194,11 +203,12 @@ addCountry({
       segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun",
                   "my-kemasik", "my-chukai", "my-cherating", "my-kuantan-port-city", "my-kota-sas", "my-paya-besar",
                   "my-maran", "my-temerloh", "my-bentong", "my-itt-gombak"]] },
-    { id: "ktm-komuter-central", name: "KTM Komuter Central Sector", color: "#00897b",
+    { id: "ktm-komuter-central", group: "KTM Komuter", name: "Central Sector", color: "#00897b",
       segments: [["my-tanjung-malim", "my-kuala-kubu-bharu", "my-rasa", "my-batang-kali", "my-serendah", "my-rawang",
                   "my-kuang", "my-sungai-buloh", "my-kepong-sentral", "my-kepong", "my-segambut-utara", "my-segambut",
                   "my-putra", "my-bank-negara", "my-kuala-lumpur", "my-kl-sentral", "my-abdullah-hukum", "my-angkasapuri",
                   "my-pantai-dalam", "my-petaling", "my-jalan-templer", "my-kg-dato-harun", "my-seri-setia",
-                  "my-setia-jaya", "my-subang-jaya", "my-batu-tiga"]] }
+                  "my-setia-jaya", "my-subang-jaya", "my-batu-tiga", "my-shah-alam", "my-padang-jawa", "my-bukit-badak",
+                 "my-klang", "my-teluk-pulai", "my-teluk-gadong", "my-kg-raja-uda", "my-jalan-kastam", "my-pelabuhan-klang"]] }
   ]
 });
