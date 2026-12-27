@@ -203,7 +203,7 @@ addCountry({
       segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun",
                   "my-kemasik", "my-chukai", "my-cherating", "my-kuantan-port-city", "my-kota-sas", "my-paya-besar",
                   "my-maran", "my-temerloh", "my-bentong", "my-itt-gombak"]] },
-    { id: "ktm-komuter-central", group: "KTM Komuter", name: "Central Sector", color: "#00897b",
+    { id: "ktm-komuter-central2", group: "KTM Komuter", name: "Central Sector 2", color: "#00897b",
       segments: [["my-tanjung-malim", "my-kuala-kubu-bharu", "my-rasa", "my-batang-kali", "my-serendah", "my-rawang",
                   "my-kuang", "my-sungai-buloh", "my-kepong-sentral", "my-kepong", "my-segambut-utara", "my-segambut",
                   "my-putra", "my-bank-negara", "my-kuala-lumpur", "my-kl-sentral", "my-abdullah-hukum", "my-angkasapuri",
