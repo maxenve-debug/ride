@@ -187,6 +187,13 @@ addCountry({
     "my-kg-raja-uda": { name: "Kg Raja Uda", pos: [3.020253,101.41023] },
     "my-jalan-kastam": { name: "Jalan Kastam", pos: [3.013128,101.402599] },
     "my-pelabuhan-klang": { name: "Pelabuhan Klang", pos: [2.999323,101.39179] },
+    "my-bukit-tengah": { name: "Bukit Tengah", pos: [5.3642711, 100.4196519] },
+    "my-simpang-ampat": { name: "Simpang Ampat", pos: [5.2860168, 100.4782919] },
+    "my-kamunting": { name: "Kamunting", pos: [5.1231091, 100.2294985] },
+    "my-padang-rengas": { name: "Padang Rengas", pos: [4.7779793, 100.8549147] },
+    "my-kobah": { name: "Kobah", pos: [5.9722674, 100.4383031] },
+    "my-kodiang": { name: "Kodiang", pos: [6.3705414, 100.2999284] },
+    "my-bukit-ketri": { name: "Bukit Ketri", pos: [6.523753, 100.2545571] },
   },
 
   // "segments" lists the station IDs in order. A branch gets its own segment.
@@ -221,18 +228,30 @@ addCountry({
       segments: [["my-kota-bharu", "my-pasir-puteh", "my-jerteh", "my-bandar-permaisuri", "my-kuala-terengganu", "my-dungun",
                   "my-kemasik", "my-chukai", "my-cherating", "my-kuantan-port-city", "my-kota-sas", "my-paya-besar",
                   "my-maran", "my-temerloh", "my-bentong", "my-itt-gombak"]] },
+          
     { id: "ktm-komuter-central1", group: "KTM Komuter", name: "Batu Caves - Pulau Sebang", color: "#00897b",
       segments: [["my-batu-caves", "my-taman-wahyu", "my-kampung-batu", "my-batu-kentonmen", "my-sentul",
                   "my-putra", "my-bank-negara", "my-kuala-lumpur", "my-kl-sentral", "my-midvalley", "my-seputeh",
                   "my-salak-selatan", "my-bandar-tasik-selatan", "my-serdang", "my-kajang", "my-kajang2",
                   "my-ukm", "my-bangi", "my-batang-benar", "my-nilai", "my-labu", "my-tiroi", "my-seremban",
                   "my-senawang", "my-sungai-gadut", "my-rembau", "my-pulau-sebang-tampin"]] },
+          
     { id: "ktm-komuter-central2", group: "KTM Komuter", name: "Tanjung Malim - Port Klang", color: "#00897b",
       segments: [["my-tanjung-malim", "my-kuala-kubu-bharu", "my-rasa", "my-batang-kali", "my-serendah", "my-rawang",
                   "my-kuang", "my-sungai-buloh", "my-kepong-sentral", "my-kepong", "my-segambut-utara", "my-segambut",
                   "my-putra", "my-bank-negara", "my-kuala-lumpur", "my-kl-sentral", "my-abdullah-hukum", "my-angkasapuri",
                   "my-pantai-dalam", "my-petaling", "my-jalan-templer", "my-kg-dato-harun", "my-seri-setia",
                   "my-setia-jaya", "my-subang-jaya", "my-batu-tiga", "my-shah-alam", "my-padang-jawa", "my-bukit-badak",
-                 "my-klang", "my-teluk-pulai", "my-teluk-gadong", "my-kg-raja-uda", "my-jalan-kastam", "my-pelabuhan-klang"]] }
+                 "my-klang", "my-teluk-pulai", "my-teluk-gadong", "my-kg-raja-uda", "my-jalan-kastam", "my-pelabuhan-klang"]] },
+
+    { id: "my-komuter-north1", group: "KTM Komuter", name: "Ipoh - Butterworth", color: "#00897b",
+      segments: [["my-butterworth", "my-bukit-tengah", "my-bukit-mertajam", "my-simpang-ampat", "my-nibong-tebal", "my-parit-buntar",
+                  "my-bagan-serai", "my-kamunting", "my-taiping", "my-padang-rengas", "my-kuala-kangsar", "my-sungai-siput",
+                  "my-ipoh"]] },
+
+    { id: "my-komuter-north2", group: "KTM Komuter", name: "Butterworth - Padang Besar", color: "#00897b",
+      segments: [["my-butterworth", "my-bukit-tengah", "my-bukit-mertajam", "my-tasek-gelugor", "my-sungai-petani", "my-gurun",
+                  "my-kobah", "my-alor-setar", "my-anak-bukit", "my-kodiang", "my-arau", "my-bukit-ketri",
+                  "my-padang-besar"]] },
   ]
 });
